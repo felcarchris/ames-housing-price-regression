@@ -29,3 +29,5 @@ def save_figure(fig, output_path: str | Path):
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.tight_layout()
     fig.savefig(path, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    return path

@@ -18,7 +18,7 @@ def build_models():
         "RandomForestRegressor": RandomForestRegressor(
             n_estimators=300,
             random_state=42,
-            n_jobs=-1,
+            n_jobs=1,
         ),
     }
 
@@ -65,4 +65,3 @@ def train_and_compare_models(X, y, test_size: float = 0.2, random_state: int = 4
         }
 
     return results, X_train, X_test, y_train, y_test
-

@@ -125,10 +125,19 @@ pip install -r requirements.txt
 
 4. Download the dataset manually from Kaggle and place `AmesHousing.csv` in `data/raw/`.
 
-5. Open the notebook:
+5. Execute the notebook:
 
 ```bash
-jupyter notebook notebooks/ames_housing_analysis.ipynb
+python scripts/validate_notebook.py notebooks/ames_housing_analysis.ipynb
+```
+
+If you prefer an interactive workflow, open `notebooks/ames_housing_analysis.ipynb` in VS Code or any Jupyter frontend already installed on your machine.
+
+## Tests and validation
+
+```bash
+pytest
+python scripts/validate_notebook.py notebooks/ames_housing_analysis.ipynb
 ```
 
 ## Current limitations
@@ -148,4 +157,3 @@ jupyter notebook notebooks/ames_housing_analysis.ipynb
 Christian Felcar
 
 Backend-focused developer interested in SQL, databases, APIs, automations, data pipelines, cloud architecture and Machine Learning.
-
